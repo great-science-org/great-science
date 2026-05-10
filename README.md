@@ -1,1 +1,3 @@
-# great-science
+# GreatScience
+
+The collection of **GreatScience** code essays.
